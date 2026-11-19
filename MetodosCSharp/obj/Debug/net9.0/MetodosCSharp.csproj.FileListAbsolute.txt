@@ -1,0 +1,16 @@
+C:\Users\HP\source\repos\AprendendoCSharp\MetodosCSharp\bin\Debug\net9.0\MetodosCSharp.exe
+C:\Users\HP\source\repos\AprendendoCSharp\MetodosCSharp\bin\Debug\net9.0\MetodosCSharp.deps.json
+C:\Users\HP\source\repos\AprendendoCSharp\MetodosCSharp\bin\Debug\net9.0\MetodosCSharp.runtimeconfig.json
+C:\Users\HP\source\repos\AprendendoCSharp\MetodosCSharp\bin\Debug\net9.0\MetodosCSharp.dll
+C:\Users\HP\source\repos\AprendendoCSharp\MetodosCSharp\bin\Debug\net9.0\MetodosCSharp.pdb
+C:\Users\HP\source\repos\AprendendoCSharp\MetodosCSharp\obj\Debug\net9.0\MetodosCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\AprendendoCSharp\MetodosCSharp\obj\Debug\net9.0\MetodosCSharp.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\AprendendoCSharp\MetodosCSharp\obj\Debug\net9.0\MetodosCSharp.AssemblyInfo.cs
+C:\Users\HP\source\repos\AprendendoCSharp\MetodosCSharp\obj\Debug\net9.0\MetodosCSharp.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\AprendendoCSharp\MetodosCSharp\obj\Debug\net9.0\MetodosCSharp.sourcelink.json
+C:\Users\HP\source\repos\AprendendoCSharp\MetodosCSharp\obj\Debug\net9.0\MetodosCSharp.dll
+C:\Users\HP\source\repos\AprendendoCSharp\MetodosCSharp\obj\Debug\net9.0\refint\MetodosCSharp.dll
+C:\Users\HP\source\repos\AprendendoCSharp\MetodosCSharp\obj\Debug\net9.0\MetodosCSharp.pdb
+C:\Users\HP\source\repos\AprendendoCSharp\MetodosCSharp\obj\Debug\net9.0\MetodosCSharp.genruntimeconfig.cache
+C:\Users\HP\source\repos\AprendendoCSharp\MetodosCSharp\obj\Debug\net9.0\ref\MetodosCSharp.dll
+C:\Users\HP\source\repos\AprendendoCSharp\MetodosCSharp\obj\Debug\net9.0\MetodosC.A5DB9E5A.Up2Date
